@@ -1,0 +1,13 @@
+{
+	"name": "start-all",
+	"version": "0.1.0",
+	"private": true,
+	"description": "One desktop shortcut that starts and opens every app in a list. Windows.",
+	"type": "module",
+	"license": "MIT",
+	"engines": { "node": ">=22.19.0" },
+	"os": ["win32"],
+	"bin": { "start-all": "start-all.mjs" },
+	"files": ["start-all.mjs", "make-shortcut.ps1", "apps.example.json", "README.md"],
+	"scripts": { "test": "node --test start-all.test.mjs" }
+}

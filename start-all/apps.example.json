@@ -1,0 +1,25 @@
+{
+	"apps": [
+		{
+			"name": "My site",
+			"url": "http://127.0.0.1:3000",
+			"expect": "<title>My site</title>",
+			"start": ["node", "server.mjs"],
+			"folder": "C:/apps/my-site"
+		},
+		{
+			"name": "Picture engine",
+			"url": "http://127.0.0.1:9000",
+			"check": "/status",
+			"expect": "\"ready\"",
+			"open": false,
+			"wait": 180,
+			"start": ["powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:/apps/engine/start.ps1"]
+		},
+		{
+			"name": "Desktop app",
+			"process": "DesktopApp.exe",
+			"start": ["C:/apps/desktop/DesktopApp.exe"]
+		}
+	]
+}
